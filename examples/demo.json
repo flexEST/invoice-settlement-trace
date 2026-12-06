@@ -1,0 +1,17 @@
+{
+  "invoices": [
+    {"id":"A-01","currency":"AZN","amount":8500},
+    {"id":"A-02","currency":"AZN","amount":5000},
+    {"id":"X-03","currency":"USD","amount":1700},
+    {"id":"X-03","currency":"USD","amount":1900}
+  ],
+  "receipts": [
+    {"id":"R01","invoice":"A-01","currency":"AZN","amount":6000,"kind":"installment"},
+    {"id":"R02","invoice":"A-01","currency":"AZN","amount":3000,"kind":"installment"},
+    {"id":"R02","invoice":"A-01","currency":"AZN","amount":3000,"kind":"installment"},
+    {"id":"R03","invoice":"A-01","currency":"AZN","amount":500,"kind":"refund"},
+    {"id":"R04","invoice":"A-02","currency":"AZN","amount":4500,"kind":"installment"},
+    {"id":"R05","invoice":"A-02","currency":"USD","amount":500,"kind":"installment"},
+    {"id":"R06","invoice":"X-03","currency":"USD","amount":1700,"kind":"installment"}
+  ]
+}
